@@ -1,0 +1,11 @@
+package com.jira.jiraclone.exception;
+
+public class WorkspaceOperationException
+        extends RuntimeException {
+
+    public WorkspaceOperationException(
+            String message
+    ) {
+        super(message);
+    }
+}
